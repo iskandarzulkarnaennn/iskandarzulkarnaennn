@@ -1,79 +1,178 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <title>Portofolio - Iskandar</title>
-    <style>
-        body {
-            font-family: Arial;
-            margin: 0;
-            background: #f4f4f4;
-        }
-        header {
-            background: #2c3e50;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-        section {
-            padding: 20px;
-            margin: 10px;
-            background: white;
-            border-radius: 8px;
-        }
-        h2 {
-            color: #2c3e50;
-        }
-        .btn {
-            background: #3498db;
-            color: white;
-            padding: 10px;
-            text-decoration: none;
-            border-radius: 5px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iskandar Zulkarnaen | IT Support</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #fff;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    background: rgba(15,23,42,0.9);
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.hero p {
+    margin: 15px 0;
+    color: #cbd5f5;
+}
+
+.btn {
+    background: #38bdf8;
+    padding: 12px 20px;
+    border-radius: 6px;
+    color: black;
+    text-decoration: none;
+}
+
+/* Section */
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+/* Card */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: #38bdf8;
+    color: black;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    color: #94a3b8;
+}
+</style>
 </head>
+
 <body>
 
-<header>
-    <h1>Iskandar Zulkarnaen</h1>
+<!-- NAVBAR -->
+<nav>
+    <h2>Iskandar</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skill">Skill</a>
+        <a href="#exp">Experience</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Halo, Saya <span>Iskandar</span></h1>
     <p>IT Support | System Administrator | Freelancer</p>
-</header>
+    <a href="#contact" class="btn">Hire Me</a>
+</div>
 
-<section>
+<!-- ABOUT -->
+<section id="about">
     <h2>Tentang Saya</h2>
-    <p>
-        Saya seorang profesional IT dengan pengalaman di bidang support, jaringan,
-        dan asset management. Siap bekerja remote maupun freelance.
-    </p>
+    <div class="card">
+        <p>
+        Profesional IT dengan pengalaman di bidang support, jaringan, dan asset management.
+        Terbiasa menangani troubleshooting, maintenance, dan support user.
+        Siap bekerja remote maupun freelance.
+        </p>
+    </div>
 </section>
 
-<section>
+<!-- SKILL -->
+<section id="skill">
     <h2>Skill</h2>
-    <ul>
-        <li>IT Support & Troubleshooting</li>
-        <li>Networking (WiFi, Router, LAN)</li>
-        <li>Asset Management IT</li>
-        <li>Helpdesk & Ticketing (GLPI)</li>
-    </ul>
+    <div class="skills">
+        <span>IT Support</span>
+        <span>Networking</span>
+        <span>Troubleshooting</span>
+        <span>Asset Management</span>
+        <span>Helpdesk (GLPI)</span>
+    </div>
 </section>
 
-<section>
+<!-- EXPERIENCE -->
+<section id="exp">
     <h2>Pengalaman</h2>
-    <p><b>IT Support</b> - (Perusahaan Anda)</p>
-    <ul>
-        <li>Maintenance laptop & PC</li>
-        <li>Handle incident & request</li>
-        <li>Monitoring jaringan</li>
-    </ul>
+    <div class="card">
+        <h3>IT Support</h3>
+        <p>Maintenance laptop, troubleshooting, monitoring jaringan</p>
+    </div>
 </section>
 
-<section>
+<!-- CONTACT -->
+<section id="contact">
     <h2>Kontak</h2>
-    <p>Email: emailkamu@gmail.com</p>
-    <p>WhatsApp: 08xxxxxxxxxx</p>
-    <a href="#" class="btn">Hubungi Saya</a>
+    <div class="card">
+        <p>Email: emailkamu@gmail.com</p>
+        <p>WhatsApp: 08xxxxxxxxxx</p>
+        <a href="https://wa.me/628xxxxxxxxxx" class="btn">Chat WhatsApp</a>
+    </div>
 </section>
+
+<footer>
+    <p>© 2026 Iskandar Zulkarnaen</p>
+</footer>
 
 </body>
 </html>
