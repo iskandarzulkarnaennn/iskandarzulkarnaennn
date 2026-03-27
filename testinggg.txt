@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio - Iskandar</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            margin: 10px;
+            background: white;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        .btn {
+            background: #3498db;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Iskandar Zulkarnaen</h1>
+    <p>IT Support | System Administrator | Freelancer</p>
+</header>
+
+<section>
+    <h2>Tentang Saya</h2>
+    <p>
+        Saya seorang profesional IT dengan pengalaman di bidang support, jaringan,
+        dan asset management. Siap bekerja remote maupun freelance.
+    </p>
+</section>
+
+<section>
+    <h2>Skill</h2>
+    <ul>
+        <li>IT Support & Troubleshooting</li>
+        <li>Networking (WiFi, Router, LAN)</li>
+        <li>Asset Management IT</li>
+        <li>Helpdesk & Ticketing (GLPI)</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Pengalaman</h2>
+    <p><b>IT Support</b> - (Perusahaan Anda)</p>
+    <ul>
+        <li>Maintenance laptop & PC</li>
+        <li>Handle incident & request</li>
+        <li>Monitoring jaringan</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Kontak</h2>
+    <p>Email: emailkamu@gmail.com</p>
+    <p>WhatsApp: 08xxxxxxxxxx</p>
+    <a href="#" class="btn">Hubungi Saya</a>
+</section>
+
+</body>
+</html>
